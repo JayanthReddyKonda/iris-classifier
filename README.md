@@ -1,6 +1,6 @@
 # iris-classifier
 
-Minimal FastAPI backend for serving an Iris classifier (.pkl). The backend accepts JSON feature input and returns predicted class and probabilities. No authentication, no database.
+Minimal FastAPI backend for serving an Iris classifier (.pkl). The backend accepts JSON feature input and returns predicted class and probabilities.
 
 ## Quick Start (Windows PowerShell)
 
