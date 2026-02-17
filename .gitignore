@@ -2,4 +2,35 @@ __pycache__/
 *.pyc
 *.db
 .env
-iris_env/
+
+# virtual environments
+venv/
+env/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs and runtime
+*.log
+logs/
+tmp/
+temp/
+
+
+# OS files
+Thumbs.db
+desktop.ini

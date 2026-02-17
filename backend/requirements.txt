@@ -1,6 +1,4 @@
 fastapi
 uvicorn
-sqlalchemy
-passlib[bcrypt]
-python-jose
-pydantic
+scikit-learn==1.7.2
+joblib
